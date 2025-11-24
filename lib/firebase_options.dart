@@ -44,9 +44,9 @@ class DefaultFirebaseOptions {
     apiKey: 'AIzaSyAlxH-BFLiZXB-GaEG7_6nBDbv68ComtPQ',
     appId: '1:678422519746:web:b68d8780a4211f0bac405b',
     messagingSenderId: '678422519746',
-    projectId: 'ldsw-37-integracion-bd',
-    authDomain: 'ldsw-37-integracion-bd.firebaseapp.com',
-    storageBucket: 'ldsw-37-integracion-bd.firebasestorage.app',
+    projectId: 'integracion_de_base_de_dato',
+    authDomain: 'integracion_de_base_de_dato.firebaseapp.com',
+    storageBucket: 'integracion_de_base_de_dato.firebasestorage.app',
     measurementId: 'G-5P31NNVEPB',
   );
 
@@ -54,16 +54,16 @@ class DefaultFirebaseOptions {
     apiKey: 'AIzaSyBjIc-w5Ph9_9SfVMdAouWdpN-DjKtIw7Y',
     appId: '1:678422519746:android:a88bb30fb86ec8f2ac405b',
     messagingSenderId: '678422519746',
-    projectId: 'ldsw-37-integracion-bd',
-    storageBucket: 'ldsw-37-integracion-bd.firebasestorage.app',
+    projectId: 'integracion_de_base_de_dato',
+    storageBucket: 'integracion_de_base_de_dato.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyCVKj0nm15KQc4Q2aZ-BXjzvyy7BboIXH0',
     appId: '1:678422519746:ios:069b89e7c43ca60eac405b',
     messagingSenderId: '678422519746',
-    projectId: 'ldsw-37-integracion-bd',
-    storageBucket: 'ldsw-37-integracion-bd.firebasestorage.app',
+    projectId: 'integracion_de_base_de_dato',
+    storageBucket: 'integracion_de_base_de_dato.firebasestorage.app',
     iosBundleId: 'com.example.ldsw36PetiionesHttp',
   );
 
@@ -71,8 +71,8 @@ class DefaultFirebaseOptions {
     apiKey: 'AIzaSyCVKj0nm15KQc4Q2aZ-BXjzvyy7BboIXH0',
     appId: '1:678422519746:ios:069b89e7c43ca60eac405b',
     messagingSenderId: '678422519746',
-    projectId: 'ldsw-37-integracion-bd',
-    storageBucket: 'ldsw-37-integracion-bd.firebasestorage.app',
+    projectId: 'integracion_de_base_de_dato',
+    storageBucket: 'integracion_de_base_de_dato.firebasestorage.app',
     iosBundleId: 'com.example.ldsw36PetiionesHttp',
   );
 
@@ -80,9 +80,9 @@ class DefaultFirebaseOptions {
     apiKey: 'AIzaSyAlxH-BFLiZXB-GaEG7_6nBDbv68ComtPQ',
     appId: '1:678422519746:web:3567e1a9c5ee07a9ac405b',
     messagingSenderId: '678422519746',
-    projectId: 'ldsw-37-integracion-bd',
-    authDomain: 'ldsw-37-integracion-bd.firebaseapp.com',
-    storageBucket: 'ldsw-37-integracion-bd.firebasestorage.app',
+    projectId: 'integracion_de_base_de_dato',
+    authDomain: 'integracion_de_base_de_dato.firebaseapp.com',
+    storageBucket: 'integracion_de_base_de_dato.firebasestorage.app',
     measurementId: 'G-KLFGMZRKKY',
   );
 }
